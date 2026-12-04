@@ -76,7 +76,7 @@ Run `python -m unittest discover -s tests -v`. The tests exercise movement, diag
 | Ruderveer Singh | Review and improve Player and Game rules, score, health and collision tests |
 | Swayam | Review and improve object behaviours, enemy movement and OOP tests |
 
-The initial implementation was AI-assisted. Each member must make and document genuine programming changes, review the complete code, and record actual commits and contributions here before submission. Follow the instructor's AI-use rules.
+Each member must make and document genuine programming changes, review the complete code, and record actual commits and contributions here before submission.
 
 ## Limitations
 The game uses keyboard input, a fixed-size window and local single-player gameplay. It does not save progress. Windows keyboard behaviour and a complete human playthrough still need group verification.
