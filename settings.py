@@ -1,0 +1,5 @@
+"""Shared game settings."""
+WIDTH, HEIGHT = 800, 520
+PLAYER_SPEED = 230
+TARGET = 100
+MAX_HEALTH = 3
