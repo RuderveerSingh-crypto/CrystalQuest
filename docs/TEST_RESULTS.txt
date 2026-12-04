@@ -1,0 +1,28 @@
+test_abstract (test_game.GameTests.test_abstract) ... ok
+test_collision_and_replacement (test_game.GameTests.test_collision_and_replacement) ... ok
+test_damage_cooldown_expires (test_game.GameTests.test_damage_cooldown_expires) ... ok
+test_diagonal (test_game.GameTests.test_diagonal) ... ok
+test_difficulty (test_game.GameTests.test_difficulty) ... ok
+test_enemy_movement (test_game.GameTests.test_enemy_movement) ... ok
+test_enemy_spawn_away_from_player (test_game.GameTests.test_enemy_spawn_away_from_player) ... ok
+test_full_health_pack_remains (test_game.GameTests.test_full_health_pack_remains) ... ok
+test_health (test_game.GameTests.test_health) ... ok
+test_inactive_states (test_game.GameTests.test_inactive_states) ... ok
+test_inheritance (test_game.GameTests.test_inheritance) ... ok
+test_invalid_score_types (test_game.GameTests.test_invalid_score_types) ... ok
+test_lose (test_game.GameTests.test_lose) ... ok
+test_loss_priority (test_game.GameTests.test_loss_priority) ... ok
+test_movement (test_game.GameTests.test_movement) ... ok
+test_multiple_level_transitions (test_game.GameTests.test_multiple_level_transitions) ... ok
+test_pause (test_game.GameTests.test_pause) ... ok
+test_polymorphism (test_game.GameTests.test_polymorphism) ... ok
+test_safe_spawns (test_game.GameTests.test_safe_spawns) ... ok
+test_score_validation (test_game.GameTests.test_score_validation) ... ok
+test_win_restart (test_game.GameTests.test_win_restart) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.003s
+
+OK
+GUI smoke test: PASS (menu, instructions, start, pause, resume, win/loss rendering, restart, exit)
+Compilation: PASS
