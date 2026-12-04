@@ -6,4 +6,4 @@ Controls: WASD or arrows for movement, P to pause, Escape to return to menu, Ent
 
 Architecture: GameApp handles the Tkinter display and input. Game owns the game state, Player and a list of GameObject instances. Player encapsulates score, health and cooldown. GameObject defines abstract update, interact and draw methods. Crystal and HealthPack implement collection behaviour; Enemy provides shared damage behaviour; Chaser and Patroller implement distinct movement. See README for the class diagram.
 
-Design decisions: use standard-library Tkinter and generated canvas graphics to avoid external dependencies; separate game rules from rendering to allow automated testing. Use a seeded random generator for repeatable tests. This is an AI-assisted design/implementation; actual group work and instructor approval must be documented separately.
+Design decisions: use standard-library Tkinter and generated canvas graphics to avoid external dependencies; separate game rules from rendering to allow automated testing. Use a seeded random generator for repeatable tests.
